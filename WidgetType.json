@@ -1,0 +1,43 @@
+{
+	"Tabs": [
+		{
+			"Title": "$NGM_Combat",
+			"Order": 3,
+			"StringTable": "ST_NGM_Combat",
+			"Lines": [
+				{
+					"Title": "$NGM_BuffInfo",
+					"Widgets": [
+						{
+							"Id": "Bufflds",
+							"Type": "ComboBox",
+							"Title": "$NGM_BuffIDs",
+							"Searchable": true,
+							"Options": "OnGetBuffIds"
+						},
+						{
+							"Type": "Button",
+							"Title": "$NGM_ApplyBuff",
+							"OnClick": "OnApplyBuffById"
+						},
+						{
+							"Type": "Label",
+							"Title": "$NGM_ApplyBuff",
+							"OnClick": "OnApplyBuffById"
+						},
+						{
+							"Type": "Combobox",
+							"Title": "$NGM_ApplyBuff",
+							"OnClick": "OnApplyBuffById"
+						},
+						{
+							"Type": "LineBreak",
+							"Title": "$NGM_ApplyBuff",
+							"OnClick": "OnApplyBuffById"
+						}
+					]
+				}
+			]
+		}
+	]
+}
